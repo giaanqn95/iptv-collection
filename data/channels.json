@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T03:52:31.816970+00:00",
-  "total": 13548,
+  "updated_at": "2026-12-05T11:29:05.747994+00:00",
+  "total": 13570,
   "channels": [
     {
       "name": "Andorra TV",
@@ -27149,7 +27149,21 @@
       "id": "20c0f9be10275bb825e9de01a76319cc"
     },
     {
-      "name": "24 Horas (720p)",
+      "name": "24 Horas (Chile) (1080p)",
+      "logo": "https://i.imgur.com/CEE9zPe.png",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "24Horas.cl@SD",
+      "url": "http://186.33.57.100:8000/play/a2sy/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "7bd4cd9cf2018b39fb30f184fb442459"
+    },
+    {
+      "name": "24 Horas (Spain) (720p)",
       "logo": "https://i.ibb.co/21sXZ3GT/24h.png",
       "category": "News;Public",
       "country": "Unknown",
@@ -27160,7 +27174,7 @@
       "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "b1e8325c2634ab114a2372bb46a2f609"
+      "id": "59d7e6e21be6950d3c11a57e7c6d81c3"
     },
     {
       "name": "24 Horas Canarias (1080p)",
@@ -29275,6 +29289,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "c762f5db1aaab7fed16a761279a9e956"
+    },
+    {
+      "name": "A Para (1080p)",
+      "logo": "https://i.imgur.com/GjHnq0c.png",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "APara.tr@SD",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "a27f67b9f40594954f3564d17bb52b2a"
     },
     {
       "name": "A Punt (720p)",
@@ -31655,6 +31683,34 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "3e5b8927fb9849fd31dad1dee36717fe"
+    },
+    {
+      "name": "Adult Swim (1080p) [Not 24/7;Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Adult_Swim_2003_logo.svg/960px-Adult_Swim_2003_logo.svg.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "AdultSwim.us@East",
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "97956832d4f8ce0389fdb34d7a4a9146"
+    },
+    {
+      "name": "Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/cvnniFH.png",
+      "category": "Animation",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "AdultSwimAquaTeenHungerForce.us@SD",
+      "url": "https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "3255ad2c96f5a61a3d06d974a806c51a"
     },
     {
       "name": "Adult Swim West [Not 24/7;Geo-blocked]",
@@ -34261,6 +34317,20 @@
       "id": "2949ccc0195da19f6f9881460b3e57b0"
     },
     {
+      "name": "Alfath Sonnah TV (1080p)",
+      "logo": "https://i.imgur.com/7VYJStp.png",
+      "category": "Religious",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "AlfathSonnahTV.eg@SD",
+      "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "ab15c9cd09af72ef6d51866821c0a7dc"
+    },
+    {
       "name": "Alfold TV (1080p)",
       "logo": "https://i.imgur.com/W6jg8iM.png",
       "category": "Entertainment",
@@ -35143,7 +35213,7 @@
       "id": "8ff0a70eb86b021f2f589b05a01193a4"
     },
     {
-      "name": "AMC (Afghanistan) (1080p)",
+      "name": "AMC (1080p)",
       "logo": "https://i.imgur.com/yj8RNnG.png",
       "category": "Music",
       "country": "Unknown",
@@ -35154,21 +35224,7 @@
       "url": "https://amchls.wns.live/hls/stream.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e2428b9d1ae227fc274f8fa90ccaf51c"
-    },
-    {
-      "name": "AMC (United States) (1080p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
-      "category": "Movies",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "AMC.us@EastHD",
-      "url": "http://41.205.93.154/AMC/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "0948cef5863f2deb1a1eecee5765632f"
+      "id": "acff9455178f8e48b0ccb31aae4eb1ae"
     },
     {
       "name": "AMC en Espanol (1080p)",
@@ -35396,7 +35452,7 @@
     },
     {
       "name": "America Television (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Am%C3%A9rica_Televisi%C3%B3n.svg/500px-Am%C3%A9rica_Televisi%C3%B3n.svg.png",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Am%C3%A9rica_HD.svg/960px-Am%C3%A9rica_HD.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
       "category": "General",
       "country": "Unknown",
       "country_name": "Unknown",
@@ -35771,6 +35827,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "777273c32d12f4dc209635751000c57b"
+    },
+    {
+      "name": "An Giang TV 1 (576p)",
+      "logo": "https://i.imgur.com/mgp6RAU.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "AnGiangTV1.vn@SD",
+      "url": "https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "de919241cdea5cd6920d2e6e58743e14"
     },
     {
       "name": "An Ninh TV HD (1080p)",
@@ -38879,6 +38949,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "647bfb8c89b6d0ce6831ddb2c24cddfa"
+    },
+    {
+      "name": "ATB (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Logo_de_ATB_Bolivia_desde_2026..png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ATB.bo@LaPaz",
+      "url": "http://186.33.57.100:8000/play/a2sm/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "0eb8c98b010b210756a809794aac317e"
     },
     {
       "name": "Atfal & Mawaheb TV (1080p)",
@@ -45797,7 +45881,7 @@
       "id": "d59667661070a17f38feea7caa673fd9"
     },
     {
-      "name": "Bollywood HD (576p)",
+      "name": "Bollywood HD (1080p)",
       "logo": "https://i.imgur.com/YLQRnXt.png",
       "category": "Movies",
       "country": "Unknown",
@@ -45805,10 +45889,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "Bollywood.ru@HD",
-      "url": "http://176.118.197.101/Bollywood_HD/index.m3u8",
+      "url": "http://185.121.1.163:8083/Bollywood/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "d654a5c6b7b2bf00de4f88663c157304"
+      "id": "492fde155ef286d5ff45144390e3164b"
     },
     {
       "name": "Bollywood HD Russia (576p)",
@@ -49479,7 +49563,7 @@
       "id": "7e14f44445cf57765bed6b231f73e69a"
     },
     {
-      "name": "Canal 4 (720p)",
+      "name": "Canal 4 (Costa Rica) (720p)",
       "logo": "https://i.imgur.com/5arZEgO.png",
       "category": "General",
       "country": "Unknown",
@@ -49490,7 +49574,21 @@
       "url": "http://45.186.106.207:8000/play/a09t/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "dfc73d3053f2ad177838679adfd32bd1"
+      "id": "9d66dbffc3c98a3231bee481a940dc95"
+    },
+    {
+      "name": "Canal 4 (Uruguay) (1080p)",
+      "logo": "https://i.imgur.com/E4gotbu.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Canal4.uy@SD",
+      "url": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "60092ebd8ab8f7a98fdfab04fa516df8"
     },
     {
       "name": "Canal 4 Esquel (720p)",
@@ -51705,20 +51803,6 @@
       "id": "cac624e948e006820a8b18a647c5400d"
     },
     {
-      "name": "Canal+ Sport (1080p) [Geo-blocked]",
-      "logo": "https://i.imgur.com/EOXnU15.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CanalPlusSport.fr@SD",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "9d62209d5d271a0fe835f0a86b5c06de"
-    },
-    {
       "name": "Canal+ Sport 2 SK",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/a/ab/CANAL%2B_SPORT_2.svg/revision/latest?cb=20241028202739",
       "category": "Sports",
@@ -53175,7 +53259,7 @@
       "id": "09c0f9ff9ae71759b7481ed20dc2e7b4"
     },
     {
-      "name": "Cay TV (720p)",
+      "name": "Cay TV (1080i) [Geo-blocked]",
       "logo": "https://i.imgur.com/ndupxwu.png",
       "category": "General",
       "country": "Unknown",
@@ -53186,7 +53270,7 @@
       "url": "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "cf07a63409994adb28119f3778b362bc"
+      "id": "969977a71c826e7d204bb3e80c481ffc"
     },
     {
       "name": "CB TV Michoacan (720p)",
@@ -56984,7 +57068,7 @@
     },
     {
       "name": "Cine 1 (1080p)",
-      "logo": "",
+      "logo": "https://www.cine1.com.tr/img/cine1loogo.png",
       "category": "General",
       "country": "Unknown",
       "country_name": "Unknown",
@@ -60357,6 +60441,20 @@
       "id": "d228418771d94cc215c3fcb4f7eb11fb"
     },
     {
+      "name": "Comedy Central (United States) (1080p)",
+      "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
+      "category": "Comedy",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ComedyCentral.us@East",
+      "url": "http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e3a8cddc57d1bd335fd3f62c562d007a"
+    },
+    {
       "name": "Comedy Central (United States) CA",
       "logo": "https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png",
       "category": "Comedy",
@@ -63535,20 +63633,6 @@
       "id": "2e071e1000e1770e3cca69797963a1b6"
     },
     {
-      "name": "DAZN 3 Portugal (720p)",
-      "logo": "https://i.imgur.com/2rXsq2m.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "DAZN3.uk@Portugal",
-      "url": "http://23.237.104.106:8080/DAZN_3/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "fb2151423f2b8a2b8885ffcba9608b7a"
-    },
-    {
       "name": "DAZN Combat (684p)",
       "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
       "category": "Sports",
@@ -65607,7 +65691,7 @@
       "id": "3cf735f95a81dfc59d3652c927f8fbb8"
     },
     {
-      "name": "Discovery Channel (United States) (1080p) [Geo-blocked]",
+      "name": "Discovery Channel (United States) (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
       "category": "Entertainment",
       "country": "Unknown",
@@ -65615,10 +65699,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "DiscoveryChannel.us@East",
-      "url": "http://212.5.144.156:8080/discovery/index.m3u8",
+      "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "830f272a7b1c33b1c09a40f512d3f039"
+      "id": "0d4dcac83791f8a1db01b13b93ea4e45"
     },
     {
       "name": "Discovery Channel Latin America (1080p)",
@@ -67651,6 +67735,20 @@
       "id": "2c203324ef0c1db04d8f58d266fc690f"
     },
     {
+      "name": "Drochia TV (1080p)",
+      "logo": "https://i.imgur.com/O6YZ0D5.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DrochiaTV.md@SD",
+      "url": "http://89.41.66.141:8000/tvdrochia",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "9f627c05f9027df8994f8046896614c8"
+    },
+    {
       "name": "DroneTV (1080p)",
       "logo": "https://i.ibb.co/S71C9RJC/dronetv.webp",
       "category": "Relax;Travel",
@@ -67733,6 +67831,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "1294439db9e54d8f633e3277f87dd3ea"
+    },
+    {
+      "name": "DSports Uruguay Premium (1080p)",
+      "logo": "https://i.imgur.com/d2ZVpVo.png",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DSportsUruguayPremium.uy@SD",
+      "url": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "c990fea2dc6ce739d6e159df221977d5"
     },
     {
       "name": "DSTV (Bulgaria) (614p) [Not 24/7]",
@@ -70421,6 +70533,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "4b6b5bffb7f9fc95ae47f78d91eb6249"
+    },
+    {
+      "name": "Entel Gol+ (1080p)",
+      "logo": "https://www.entel.bo/activos/assets/images/icons/icoENTGOL.png",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "EntelGolPlus.bo@SD",
+      "url": "http://186.33.57.100:8000/play/a2il/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e620dde3074f42acb0a664337ccf2360"
     },
     {
       "name": "entelevision (1080p) [Not 24/7]",
@@ -76385,6 +76511,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "5101ee5cb5e18088faf1846c7ece60de"
+    },
+    {
+      "name": "FOX Central Pamana (1080p)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "FOXCentral.mx@Pamana",
+      "url": "http://186.33.57.100:8000/play/a2oo/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "86a50bd47b6109fd61f7cb5d4f365a95"
     },
     {
       "name": "Fox Deportes (720p)",
@@ -88609,6 +88749,20 @@
       "id": "d2e561149dfbdde034d7e0847dd4ef6c"
     },
     {
+      "name": "IVC Panregional (1080p)",
+      "logo": "https://i.imgur.com/HyXYR2o.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "IVC.ve@Panregional",
+      "url": "http://186.33.57.100:8000/play/a25t/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "f97e99906c431a7cdba1f4868c9e2891"
+    },
+    {
       "name": "Ivoire Channel (720p)",
       "logo": "https://i.imgur.com/gKbNqQv.png",
       "category": "Music",
@@ -93565,7 +93719,7 @@
       "id": "ddf3bb99ebc3013e43b666ca1f1734f6"
     },
     {
-      "name": "KpopTV Play (576p)",
+      "name": "KpopTV Play (720p)",
       "logo": "https://i.imgur.com/Tf0vweF.png",
       "category": "Music",
       "country": "Unknown",
@@ -93573,10 +93727,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "KpopTVPlay.br@SD",
-      "url": "https://giatv.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8",
+      "url": "https://live.kpoptv.top/cdn/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "8cceff693365b4130162dde2d2c9470e"
+      "id": "9cb0499d25c7d7e53d7e9bc4226ae336"
     },
     {
       "name": "KPVM-LD 25.1 (720p)",
@@ -94839,7 +94993,7 @@
       "id": "3a90a5a76dc77d1bd4daf55a672f938b"
     },
     {
-      "name": "La Red (720p)",
+      "name": "La Red (1080p)",
       "logo": "https://i.imgur.com/nJOVM6e.png",
       "category": "General",
       "country": "Unknown",
@@ -94847,10 +95001,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "LaRed.cl@SD",
-      "url": "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2sz/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "b6412030a81e809d53ec5196300daeae"
+      "id": "a8e792da03a7ec408d7bf235d36c053d"
     },
     {
       "name": "La Reina TV (360p) [Geo-blocked]",
@@ -95581,7 +95735,7 @@
       "id": "3a58e319fcb535de82655b651912e866"
     },
     {
-      "name": "LaPuraCrema Television",
+      "name": "LaPuraCrema Television (1080p)",
       "logo": "https://i.imgur.com/EJf1eRt.png",
       "category": "Music",
       "country": "Unknown",
@@ -95589,10 +95743,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "LaPuraCremaTelevision.ve@SD",
-      "url": "https://streamlov.alsolnet.com/lapuracrema/live/playlist.m3u8",
+      "url": "https://streaming5.globalhostla.com/rtplive/lapuracrema/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "36c30217bcea9689996d8152f8d9dcf5"
+      "id": "1aec51e70b81ef21f90866a4cd16bc22"
     },
     {
       "name": "Lara en Redes",
@@ -103575,6 +103729,48 @@
       "id": "f60cf60377c1f5fc01bb622a34d0656f"
     },
     {
+      "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Movies\",CineMaraton",
+      "logo": "https://i.imgur.com/BY8UZa0.png",
+      "category": "Movies",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CineMaraton.ro@SD",
+      "url": "https://dokagents.site/live/cinemaraton/mono.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "c341cb5d57e2f066cce9f9edaf46d550"
+    },
+    {
+      "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Outdoor\",Digi Animal World",
+      "logo": "https://i.imgur.com/LUvGjAz.png",
+      "category": "Outdoor",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DigiAnimalWorld.ro@SD",
+      "url": "https://dokagents.site/live/digianimalw/mono.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "f1da019be62f07b417eeaf8ce7a61f18"
+    },
+    {
+      "name": "like Gecko) Chrome/155.0.0.0 Mobile Safari/537.36\" group-title=\"Undefined\",Digi Life",
+      "logo": "https://i.imgur.com/YhKpUkd.png",
+      "category": "Undefined",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DigiLife.ro@SD",
+      "url": "https://dokagents.site/live/digilife/mono.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "ab5ddbfd472eee709acdf69d244f51ef"
+    },
+    {
       "name": "like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0\" group-title=\"News\",Antena 3 CNN (1080p)",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/8/82/Antena_3_CNN_2022_v1.png/revision/latest/scale-to-width-down/512",
       "category": "News",
@@ -108461,6 +108657,20 @@
       "id": "378b645c6c9f351f22e1c792e7d3c9dc"
     },
     {
+      "name": "Mansudae Television (1080i) [Not 24/7]",
+      "logo": "https://i.imgur.com/7xowUs2.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "MansudaeTelevision.kp@HD",
+      "url": "https://live.koryocdn.org/mansudae/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "a65ae29ba6be97cd454d8f75a4d0d274"
+    },
+    {
       "name": "Mantavya News (576p)",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png",
       "category": "News",
@@ -109299,6 +109509,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "5a2bd5bfd87fe9dd6b693c77c5e93f28"
+    },
+    {
+      "name": "Max One",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/74/Logo_of_MAXOne.png",
+      "category": "Undefined",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "MaxOne.bg@SD",
+      "url": "http://92.247.25.42:11175/",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "f132c74e888baec71639fb98d652afa5"
     },
     {
       "name": "Max TV (1080p)",
@@ -110785,6 +111009,20 @@
       "id": "593b5ba7cf0b030de52054f67d6590d9"
     },
     {
+      "name": "Meie TV Mali (1080p)",
+      "logo": "https://www.eglisemeiemali.org/wp-content/uploads/2024/01/logo-MEIE2023.png",
+      "category": "Religious",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "MeieTVMali.ml@SD",
+      "url": "https://meietv.eglisemeiemali.org/hls/meie.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "d8e4f44379771ae5e66a755e78a36c6d"
+    },
+    {
       "name": "Mekameleen TV (1080p)",
       "logo": "https://i.imgur.com/q7iVchl.png",
       "category": "News",
@@ -111807,18 +112045,18 @@
       "id": "4e283fa6f92a6f3fec49427c0e4815f2"
     },
     {
-      "name": "Mindanow Network TV (1080p)",
+      "name": "Mindanow Network (1080p)",
       "logo": "https://i.imgur.com/xBlYirh.jpeg",
       "category": "General",
       "country": "Unknown",
       "country_name": "Unknown",
       "language": "Unknown",
       "nsfw": false,
-      "tvg_id": "MindanowNetworkTV.ph@HD",
+      "tvg_id": "MindanowNetwork.ph@HD",
       "url": "https://cdn.vegasplus.us/vegas/mmn01/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "f91a4bb6902059d7034f0437681102a2"
+      "id": "deb4c6c3a2e501bc35cb5123e922ce99"
     },
     {
       "name": "MINFAV TV",
@@ -121593,7 +121831,7 @@
       "id": "93312e4e2fccbe308cb47342846ebac3"
     },
     {
-      "name": "Nortena Tv (576p)",
+      "name": "Nortena Tv (1080p)",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU",
       "category": "Entertainment",
       "country": "Unknown",
@@ -121601,10 +121839,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "NortenaTv.ve@HD",
-      "url": "https://lbgo.bozztv.com/ssh101/ssh101/nortenatv1234/playlist.m3u8",
+      "url": "https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "20b5165af8d3feb49e66533e53cd1cff"
+      "id": "c1dbba16616839c41f2446692f43558b"
     },
     {
       "name": "Nortevision (1080p)",
@@ -127681,6 +127919,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "da8157c7bf88c0acde6e8d54808f8acf"
+    },
+    {
+      "name": "Pasiones Latin America HD (1080p)",
+      "logo": "https://i.imgur.com/VGnbWjO.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "PasionesLatinAmerica.us@HD",
+      "url": "https://cdnbarinas.tvzamora.com/pasiones/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "8f09fd9f581b76c5a018ce6a9cbfff6b"
     },
     {
       "name": "Passione Lotto (300p)",
@@ -134991,7 +135243,7 @@
       "id": "8a43255d024040a4f88c66c5f8455e1a"
     },
     {
-      "name": "Polsat (1080p) [Geo-blocked]",
+      "name": "Polsat (1080p)",
       "logo": "https://i.imgur.com/xff6zGN.png",
       "category": "General",
       "country": "Unknown",
@@ -134999,10 +135251,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "Polsat.pl@SD",
-      "url": "https://cdn-s-playnow-live.pluscdn.pl/ch/1502600/308/dash/20a18c30/live.mpd",
+      "url": "http://46.149.222.219:18002/polsathd",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "ce6b91baa2956b30977d1947bc2ce322"
+      "id": "75b2370bc94797117a3280d7bc0a60e9"
     },
     {
       "name": "Polsat 1 [Not 24/7]",
@@ -140717,6 +140969,20 @@
       "id": "96c2d6e8b02ac086bb7b53b051008c1e"
     },
     {
+      "name": "Rahe Nejat TV (720p)",
+      "logo": "",
+      "category": "Religious",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "RaheNejatTV.us@SD",
+      "url": "https://hls.rahenejat.live/hls/stream.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "ec1e3638abe3cffb18dca190882ffb14"
+    },
+    {
       "name": "Rai 1 (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",
       "category": "Undefined",
@@ -141149,20 +141415,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "cb776b2dd3c15c58fba67452d0a9aca7"
-    },
-    {
-      "name": "Rajdhani TV SD (1080p)",
-      "logo": "https://i.imgur.com/MBm2gPz.jpeg",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "RajdhaniTV.bd@SD",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "9fd3fd64c5ed9fcf6f0192bd2063f4ea"
     },
     {
       "name": "Rajeen TV (1080p) [Not 24/7]",
@@ -142649,7 +142901,7 @@
       "id": "45501d72339f60593c58192ef3c11096"
     },
     {
-      "name": "RedADvenir TV (360p) [Not 24/7]",
+      "name": "RedADvenir TV (1080p)",
       "logo": "https://i.imgur.com/WGkMt2j.png",
       "category": "Undefined",
       "country": "Unknown",
@@ -142657,10 +142909,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "RedADvenirTV.bo@SD",
-      "url": "http://streamer1.streamhost.org:1935/salive/GMIredadvenirm/playlist.m3u8",
+      "url": "http://186.33.57.100:8000/play/a2q0/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "b59fd5d65140fe9fde675ce51eb054ca"
+      "id": "9e4b6a2257c1369a61f459737407a257"
     },
     {
       "name": "RedADvenir TV KSCE (360p)",
@@ -147813,6 +148065,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "43f71ab40931692efda2156055f8b409"
+    },
+    {
+      "name": "Ryongnamsan Television (1080i) [Not 24/7]",
+      "logo": "https://i.imgur.com/1BHJjY4.png",
+      "category": "Education",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "RyongnamsanTelevision.kp@HD",
+      "url": "https://live.koryocdn.org/ryongnamsan/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "5a2afdca449bc401fd79b06d350d548b"
     },
     {
       "name": "Ryzhiy (576i)",
@@ -154227,6 +154493,20 @@
       "id": "f96a60da799e2b0b58fd72d72d56cd45"
     },
     {
+      "name": "Sony Channel Andes HD (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png",
+      "category": "Undefined",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "SonyChannelAndes.us@HD",
+      "url": "https://cdnbarinas.tvzamora.com/sony/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "c60024dd6dc99cd6c60d2ade8a6320af"
+    },
+    {
       "name": "Sony Entertainment Television HD (1080p)",
       "logo": "https://dtil.tmsimg.com/assets/s159096_ld_h15_aa.png?lock=720x540",
       "category": "Entertainment",
@@ -154297,7 +154577,7 @@
       "id": "15bbe0c96238ed5a8b23ea785482795f"
     },
     {
-      "name": "Sony Movies Latin America (720p)",
+      "name": "Sony Movies Latin America (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
       "category": "Movies",
       "country": "Unknown",
@@ -154305,10 +154585,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "SonyMoviesLatinAmerica.us@SD",
-      "url": "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8",
+      "url": "https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e3c8e95a18b7898649d0b48ea3912d1e"
+      "id": "5463e45e9457fbb646c211eeaa0e1091"
     },
     {
       "name": "Sony One Blacklist (1080p)",
@@ -154493,7 +154773,7 @@
       "id": "94750732e240db192447d40455f03378"
     },
     {
-      "name": "SOS Kanal Plus (720p)",
+      "name": "SOS Kanal Plus (1080p)",
       "logo": "https://i.imgur.com/9SD40uH.png",
       "category": "Sports",
       "country": "Unknown",
@@ -154501,10 +154781,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "SOSKanalPlus.rs@SD",
-      "url": "https://53be5ef2d13aa.streamlock.net/soskanalplus/soskanalplus.stream/playlist.m3u8",
+      "url": "https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "a8297f07ab71256bf4858aac8c160618"
+      "id": "b240ebccc699ce39e95fc4008347bc62"
     },
     {
       "name": "SOU TV (720p)",
@@ -155695,6 +155975,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "8b16431107498ef40142eab2e198918f"
+    },
+    {
+      "name": "Sports Television (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/HvFpGeH.png",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "SportsTelevision.kp@HD",
+      "url": "https://live.koryocdn.org/sports/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "0b26c075f63f037749ae1b47e15a2e47"
     },
     {
       "name": "SportsGrid (1080p)",
@@ -166771,7 +167065,7 @@
       "id": "5f23d5acf7e90696a02c5cea5bfe41e4"
     },
     {
-      "name": "Tigo Sports (Bolivia) (720p) [Geo-blocked]",
+      "name": "Tigo Sports (Bolivia) (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png",
       "category": "Sports",
       "country": "Unknown",
@@ -166779,10 +167073,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "TigoSports.bo@SD",
-      "url": "https://dipdxjic51jcl.cloudfront.net/out/v1/81f769d780694be488d85811331c8a4f/index.m3u8",
+      "url": "http://186.33.57.100:8000/play/a27r/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e5df52fb370ea8c336ccd2608d353643"
+      "id": "2bdbccd7db9d223b5fa94e272bd1db52"
     },
     {
       "name": "Tigo Sports (Honduras) (1080p)",
@@ -173211,7 +173505,7 @@
       "id": "a70412fb9176341db2eeec5629662a40"
     },
     {
-      "name": "TV Mega Brejo (1080i)",
+      "name": "TV Mega Brejo HD (1080i)",
       "logo": "https://i.postimg.cc/C57vfsDw/Whats-App-Image-2026-11-30-at-21-30-08.jpg",
       "category": "Entertainment",
       "country": "Unknown",
@@ -173222,7 +173516,7 @@
       "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "8cdb20452ea40dc9a0a582c1bb8e363e"
+      "id": "0edaba8d7c43e239097c96034358419b"
     },
     {
       "name": "TV Metropole (720p) [Not 24/7]",
@@ -175491,6 +175785,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "fa923b4197a9504531f7ba46dc69db1a"
+    },
+    {
+      "name": "TV4 (Poland) (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/TV4Polska.png",
+      "category": "Undefined",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TV4.pl@SD",
+      "url": "http://46.149.222.219:18002/tv4hd",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "9dbd2ec2832c6f03e3b076741257d025"
     },
     {
       "name": "TV4 (United States) (360p)",
@@ -180307,6 +180615,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "aecd235ebbc07ef74e7a5fe57379ed0a"
+    },
+    {
+      "name": "Unitel (Bolivia) Tarija (1080p)",
+      "logo": "https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Unitel.bo@Tarija",
+      "url": "https://edge.enhdtv.com/global/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "8b5e4221c59ae92b1cb950e0d1f1fc38"
     },
     {
       "name": "Unitel (Peru) (1080p)",
@@ -187489,20 +187811,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "1125c57fc07d739adace207d39cb07ec"
-    },
-    {
-      "name": "Yalta TV (480p) [Geo-blocked]",
-      "logo": "https://img.cataloxy.ru/fl/97/e3/808131.gif",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "YaltaTV.ru@SD",
-      "url": "http://195.26.83.96:7029/play/a006",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "0ed6ec364b3aa24108696b33c906bafa"
     },
     {
       "name": "Yam Tichoni (1080p)",

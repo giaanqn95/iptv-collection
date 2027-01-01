@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T10:08:36.144296+00:00",
-  "total": 13325,
+  "updated_at": "2027-01-01T10:39:01.432344+00:00",
+  "total": 13319,
   "channels": [
     {
       "name": "Andorra TV",
@@ -30061,6 +30061,20 @@
       "id": "05c6e016cb64b30e2b9e077b85299302"
     },
     {
+      "name": "ABC (720p) [Not 24/7]",
+      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ABC.us@East",
+      "url": "http://23.237.104.27:8080/USA_ABC/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "bc08aa0aeddaab69c5629214cafbac1e"
+    },
+    {
       "name": "ABC Australia",
       "logo": "https://i.imgur.com/qQ33TVM.png",
       "category": "General",
@@ -30199,6 +30213,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "e39ee1a7f42a491b454b56c01483cc41"
+    },
+    {
+      "name": "ABC KNXV-TV (1080p)",
+      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ABC.us@KNXVTV",
+      "url": "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "780bc99704b944f7ecb903e99fa1c922"
     },
     {
       "name": "ABC KRGV-TV (720p)",
@@ -30661,6 +30689,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "544b8575d0af3052f3d280449396bfc7"
+    },
+    {
+      "name": "ABC WFTS-TV (1080p)",
+      "logo": "https://i.imgur.com/pvXZ8DX.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ABC.us@WFTSTV",
+      "url": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "9b69bbaf69e4718fdd6f7e30e5bcca1c"
     },
     {
       "name": "ABC WFTV (1080p) [Geo-blocked]",
@@ -33275,10 +33317,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AlEkhbariya.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e51ae102eebb6ab36a5d8a96629be967"
+      "id": "1805349d7a54cce282d0e437dffa62c2"
     },
     {
       "name": "Al Ghad TV (1080p)",
@@ -33799,7 +33841,7 @@
       "id": "23305e42cc4cd8e5b4eccb882f6628fc"
     },
     {
-      "name": "Al Quran Al Kareem TV (1080p)",
+      "name": "Al Quran Al Kareem TV (720p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",
       "category": "Religious",
       "country": "Unknown",
@@ -33807,10 +33849,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AlQuranAlKareemTV.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
+      "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "780a47c10d9c1ea433da0a65451b3a84"
+      "id": "3ce248ef11899e58b27bc318d53acea5"
     },
     {
       "name": "Al Rasheed TV (1080p) [Not 24/7]",
@@ -33891,10 +33933,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AlSaudiya.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "d699abc8bea826434b1aac48637616c0"
+      "id": "53ce3aac02b4bf77789f30b71d6825f2"
     },
     {
       "name": "Al Saudiya Alaan (1080p)",
@@ -33967,7 +34009,7 @@
       "id": "532fbcddb02fa7a043d1e6ff585edf5e"
     },
     {
-      "name": "Al Sunnah Al Nabawiyah TV (1080p)",
+      "name": "Al Sunnah Al Nabawiyah TV (720p)",
       "logo": "https://aloula.faulio.com/storage/mediagallery/33/92/fullhd_879e557011826f507a045b4e0b4c3b57ba93edae.png",
       "category": "Religious",
       "country": "Unknown",
@@ -33975,10 +34017,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AlSunnahAlNabawiyahTV.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
+      "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "1d110fa0918dabc75fb7792140e75c3f"
+      "id": "22c052c425da5d550a66cc5d5034d7cd"
     },
     {
       "name": "Al Wafa Tarim (720p)",
@@ -39043,10 +39085,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AsharqDiscovery.sa@SD",
-      "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
+      "url": "https://live-discovery.asharq.com/asharq.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "11502f416c63ebebe960555e76d7969a"
+      "id": "09703f14d0c8854a9627137e9cfe51ed"
     },
     {
       "name": "Asharq Documentary (1080p)",
@@ -39057,10 +39099,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AsharqDocumentary.sa@SD",
-      "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
+      "url": "https://live-documentary.asharq.com/asharq.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "0236353840ff79fc361b43a838ce5188"
+      "id": "fdb4e1cc337746d8abf3dc4ce4748a7c"
     },
     {
       "name": "Asharq News (1080p)",
@@ -39085,10 +39127,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "AsharqRadio.sa@SD",
-      "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+      "url": "https://live-radio.asharq.com/asharq.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "a806f1f7fc60c88f24fba9696696d51b"
+      "id": "a096ddf4c91d26fd88e7ca5ac67ff61f"
     },
     {
       "name": "Ashiil TV (480p)",
@@ -40897,20 +40939,6 @@
       "id": "c681444b10849f875a7492760e1e361b"
     },
     {
-      "name": "AXN White (United States) Portugal",
-      "logo": "https://i.imgur.com/47IKxmt.png",
-      "category": "Entertainment",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "AXNWhite.us@Portugal",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F328698532772b83e8ca83a",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "1003101fcf9ebe7a6f61a64f9745790d"
-    },
-    {
       "name": "AXS TV (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AXS_TV_logo.svg/960px-AXS_TV_logo.svg.png",
       "category": "Music",
@@ -41919,7 +41947,7 @@
       "id": "fbaffb35dfc93ce8a3a3d90569fd65c2"
     },
     {
-      "name": "Band Sports (1080p)",
+      "name": "Band Sports (720p)",
       "logo": "https://i.imgur.com/EuPvzJe.png",
       "category": "Sports",
       "country": "Unknown",
@@ -41927,10 +41955,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "BandSports.br@SD",
-      "url": "https://cdn-5.nxplay.com.br/BAND_SPORTS/index.m3u8",
+      "url": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "9ef44836518405256c5392140e051516"
+      "id": "6f901a2adfa7bf0cb41470108994d4de"
     },
     {
       "name": "Bandamax (1080p)",
@@ -41947,7 +41975,7 @@
       "id": "ef0c3d25d8c1cee050aab2da71b7e2ed"
     },
     {
-      "name": "BandNews (1080p)",
+      "name": "BandNews (720p)",
       "logo": "https://i.ibb.co/0jVZBFp/u8ya-iw-R-400x400.jpg",
       "category": "News",
       "country": "Unknown",
@@ -41955,10 +41983,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "BandNews.br@SD",
-      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8",
+      "url": "http://45.177.114.115/BAND_NEWS/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "94e2230c1ed66e64a86edc88c6416923"
+      "id": "2104fde2475343a94ec96daadcc2a671"
     },
     {
       "name": "Bandung TV (360p)",
@@ -42519,6 +42547,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "962c8522025e692a09cd26105e816cf7"
+    },
+    {
+      "name": "BBC Earth Turkiye",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7e/BBC_Earth_2023.svg",
+      "category": "Documentary",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "BBCEarth.uk@Turkiye",
+      "url": "https://one.st23.lol/hls/bbc/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "7a19970b72b9d66af22ec991332aeb2b"
     },
     {
       "name": "BBC Earth US (1080p)",
@@ -45349,7 +45391,7 @@
       "id": "dc7563574ec8aa886bc5f5bfb8b50026"
     },
     {
-      "name": "Binh Thuan TV (720p)",
+      "name": "Binh Thuan TV (1080p) [Geo-blocked]",
       "logo": "",
       "category": "Undefined",
       "country": "Unknown",
@@ -45357,10 +45399,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "BinhThuanTV.vn@SD",
-      "url": "https://dethich.pw/lamdong2/index.m3u8",
+      "url": "https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "c9238307e4fd45ed62a2b65da06d3439"
+      "id": "6b939a5474136b9e4699e4dc665e4afb"
     },
     {
       "name": "Bio Bio TV (1080p)",
@@ -46791,20 +46833,6 @@
       "id": "036cfe2f4b492226d2fa267efaefa76c"
     },
     {
-      "name": "Box Hits (720p)",
-      "logo": "https://i.imgur.com/kL9ubfw.png",
-      "category": "Movies",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "BoxHits.vn@SD",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.1.10:8034",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "1e035f2ce73d044f0d0969b05c5373e8"
-    },
-    {
       "name": "BPTV (360p)",
       "logo": "https://i.imgur.com/ObNBL7L.png",
       "category": "Legislative",
@@ -47461,6 +47489,34 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "98a62a31ef4fee3fc2cbfd9c7f14dfb6"
+    },
+    {
+      "name": "BS Fuji (1080p)",
+      "logo": "https://i.imgur.com/GzdCXAJ.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "BSFuji.jp@SD",
+      "url": "http://136.239.158.18:6610/001/2/ch00000090990000001165/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqH%2B5l99GK8Rg%2FAZvU0C4flytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001376&contentid=ch00000000000000001376&videoid=ch00000090990000001165&recommendtype=0&userid=1293542013193&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=FHCWZ7XXFIVXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "b3f6d53b61fd6ab5d8a651eefe208268"
+    },
+    {
+      "name": "BS TV (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/lnTvL1Z.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "BSTV.ci@SD",
+      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "43cec4adad45a3bb6fbe636626b55af6"
     },
     {
       "name": "BST (1080p)",
@@ -51439,20 +51495,6 @@
       "id": "ae7af1410f355a5ecf7c1d13c2bea76a"
     },
     {
-      "name": "Canal J (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png",
-      "category": "Kids",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CanalJ.fr@SD",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "48f6160eb83a17348672d581f7a6c264"
-    },
-    {
       "name": "Canal Latino 54 (360p)",
       "logo": "https://i.imgur.com/mKUQoX7.png",
       "category": "Undefined",
@@ -53133,7 +53175,7 @@
       "id": "19a7d9adc43d0c8d16227e373d07f8c5"
     },
     {
-      "name": "Cartoon Network (Turkiye)",
+      "name": "Cartoon Network (Turkiye) (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
       "category": "Animation;Kids",
       "country": "Unknown",
@@ -53141,10 +53183,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "CartoonNetwork.tr@SD",
-      "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+      "url": "https://tv-m3u8.onrender.com/rec/CARTON_NETWORK.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "02ccca21ee098bcbb18d47341b1a9b31"
+      "id": "bc8de6249f39fd2d16b1ee9caadbc988"
     },
     {
       "name": "Cartoon Network (United Kingdom) (1080p)",
@@ -54099,6 +54141,20 @@
       "id": "a7e78972d0510ef0db67835d8c8cb0fb"
     },
     {
+      "name": "CBS KCTV (1080p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CBS.us@KCTV",
+      "url": "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e1b7fe053bddf7dc6bf19f9d89e3f4d5"
+    },
+    {
       "name": "CBS KIRO-TV (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
       "category": "General",
@@ -54195,6 +54251,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "789d308485006e64068f78a65b00222a"
+    },
+    {
+      "name": "CBS KWCH-DT (1080p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CBS.us@KWCHDT",
+      "url": "https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "4d1ad4fa159b6a25e134eda154c198ae"
     },
     {
       "name": "CBS KWTV-DT (720p) [Not 24/7]",
@@ -54477,6 +54547,20 @@
       "id": "54265548cac16fff94cc6c4eca0a8016"
     },
     {
+      "name": "CBS WBTV (1080p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CBS.us@WBTV",
+      "url": "https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "1147752e4ab965e1ce184f81e33761e8"
+    },
+    {
       "name": "CBS WCBI-TV (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/5/50/WCBITVDT.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "category": "General",
@@ -54575,6 +54659,20 @@
       "id": "6761fdc86d615d6352d0456c4da28993"
     },
     {
+      "name": "CBS WOIO (1080p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CBS.us@WOIO",
+      "url": "https://amg00312-amg00312c60-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c60-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e6bb2f301ed8662018d813881bef5784"
+    },
+    {
       "name": "CBS WTKR (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
       "category": "General",
@@ -54587,6 +54685,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "6910b13956f1ffd3778c5a9f7678979b"
+    },
+    {
+      "name": "CBS WTVF (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CBS.us@WTVF",
+      "url": "https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "08bdb9727d46ba12af6346207c1e8299"
     },
     {
       "name": "CBS WTVR-TV (1080p)",
@@ -57697,6 +57809,20 @@
       "id": "2a839fc2e0c58eddfedb0ba5abba82ed"
     },
     {
+      "name": "Cine Mo! (576p)",
+      "logo": "https://i.imgur.com/rGAOD3f.png",
+      "category": "Movies",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CineMo.ph@SD",
+      "url": "http://136.239.158.30:6610/001/2/ch00000090990000001254/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BpP1%2FTBq4G4yW%2Bysf7XC2GUytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001547&contentid=ch00000000000000001547&videoid=ch00000090990000001254&recommendtype=0&userid=1828619826254&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=RW7BWNI1AISXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "1763fef56e8366e5519f6ff36c6f74ef"
+    },
+    {
       "name": "Cine Nanar (1080p)",
       "logo": "https://i.imgur.com/YnUZd3W.png",
       "category": "Movies",
@@ -57905,20 +58031,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "d1d3df627745a356a2612231cf1aad89"
-    },
-    {
-      "name": "Cine+ Classic (1080p)",
-      "logo": "https://i.imgur.com/y2zeLS3.jpeg",
-      "category": "Movies",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CinePlusClassic.fr@SD",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "4a21ea8cd7799d138f2b101d2e355e64"
     },
     {
       "name": "Cine.Ar (1080p)",
@@ -58311,6 +58423,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "28d969d89b015387763126fbc19d5fcd"
+    },
+    {
+      "name": "Cinethronix",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/d/dd/Cinethronix.svg/revision/latest?cb=20220925082736",
+      "category": "Movies",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Cinethronix.ro@SD",
+      "url": "http://91.235.165.117:8001/play/a00o/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "93411577c63c4bb7a6f1bded085ba246"
     },
     {
       "name": "Cinevault 80s (540p) [Geo-blocked]",
@@ -59909,20 +60035,6 @@
       "id": "be6e037297c54eeb3b39089dbdab3ad5"
     },
     {
-      "name": "CNBC Asia HD (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",
-      "category": "Business",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CNBCAsia.sg@HD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9855",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "2278fc90b982d54bcd3e9dc55c3c7589"
-    },
-    {
       "name": "CNBC Awaaz (1080p)",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png",
       "category": "Business",
@@ -60439,20 +60551,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "e8f41fb3a3bc2959a21683ed6bf5177a"
-    },
-    {
-      "name": "CNNj (1080p)",
-      "logo": "https://i.imgur.com/Ft6wEdO.png",
-      "category": "News",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CNNj.jp@SD",
-      "url": "http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "6da4cface1e374701e6fc3c68cde1a50"
     },
     {
       "name": "CNT Mas TV (720p) [Not 24/7]",
@@ -62863,20 +62961,6 @@
       "id": "744214153d335ad0e30d48f04e320bff"
     },
     {
-      "name": "CTV (Canada) CFTO-DT (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/960px-CTV_logo_2018.svg.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CTV.ca@CFTODT",
-      "url": "http://stream.cammonitorplus.net/1712/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "e9b728ac04c30fa25b1687d0745ea49c"
-    },
-    {
       "name": "CTV (India) (1080p)",
       "logo": "https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg",
       "category": "Music",
@@ -62903,20 +62987,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "0c0fa340b48f509ceeba1501bff0bcf1"
-    },
-    {
-      "name": "CTV 2 Atlantic (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/CTV_2_2018.svg/960px-CTV_2_2018.svg.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "CTV2Atlantic.ca@SD",
-      "url": "http://stream.cammonitorplus.net/1731/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "bafe627c191442d1a2f145ef79557f54"
     },
     {
       "name": "CTV 9 (1080p)",
@@ -63421,6 +63491,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "d7966fa96a5310b53fb589e68605d82b"
+    },
+    {
+      "name": "Da Vinci",
+      "logo": "https://i.imgur.com/iBx7K1M.png",
+      "category": "Education",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DaVinci.de@SD",
+      "url": "http://212.70.131.37:8000/play/a03c",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "a98002f00927661b4df58e173c9117e3"
     },
     {
       "name": "Da Vinci Asia Vietnam (1080p)",
@@ -66573,6 +66657,20 @@
       "id": "02839b721f500b15c1276b082cc81562"
     },
     {
+      "name": "Disney Channel (Israel)",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/3840px-2022_Disney_Channel_logo.svg.png",
+      "category": "Kids",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DisneyChannel.il@SD",
+      "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-disney-il-hd/video.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "aaaf2bc1b0acdb2cece15b6454e0be17"
+    },
+    {
       "name": "Disney Channel (Japan)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg",
       "category": "Kids",
@@ -66795,6 +66893,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "7aa6358629ada8083938f682dde5d63e"
+    },
+    {
+      "name": "Disney Junior (Israel)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg",
+      "category": "Kids",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "DisneyJunior.il@SD",
+      "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/disney-jr-il/video.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e10644319c12b58c81e88e75fef9e575"
     },
     {
       "name": "Disney Junior (Poland) (576p)",
@@ -67799,10 +67911,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "DongNaiTV3.vn@SD",
-      "url": "https://dethich.pw/dongnai3/index.m3u8",
+      "url": "https://tv.vietanhtv.top/vieon/vieon.php?id=dong-nai-3",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "cd0a61ef506e06cf2031d5b6d87020c0"
+      "id": "1f2e823495e77341f7dcdcfb3bf29df8"
     },
     {
       "name": "Dong Thap TV (720p)",
@@ -71795,6 +71907,20 @@
       "id": "4cb944254bed1c9c1210512cfe77e85f"
     },
     {
+      "name": "ESPN 7 Latin America (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ESPN7LatinAmerica.us@SD",
+      "url": "http://190.60.32.178:8178/play/a0hs/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "8a3817a72f1bf4a1d080dfb65fa04cf2"
+    },
+    {
       "name": "ESPN Deportes (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/ESPN_Deportes.svg/960px-ESPN_Deportes.svg.png",
       "category": "Sports",
@@ -75309,20 +75435,6 @@
       "id": "482a56b5c5a15d774119838719674fb3"
     },
     {
-      "name": "FILMBOX+ One Nederland",
-      "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
-      "category": "Movies",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "FILMBOXPlusOne.pl@Nederland",
-      "url": "http://46.149.191.219:9100/play/a015",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "d0b6c42b8b458f356c495ed287e7af29"
-    },
-    {
       "name": "FILMBOX+ One Ukraine & Baltics (450p) [Geo-blocked]",
       "logo": "https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bone.png",
       "category": "Movies",
@@ -76317,6 +76429,20 @@
       "id": "feb984bbaf92b3443f66d5e74094c454"
     },
     {
+      "name": "FOX 11 Local Los Angeles",
+      "logo": "",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "FOX11LocalLosAngeles.us@HD",
+      "url": "https://jmp2.uk/plu-667f2c7b22acab0008b7072b.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e4300f03d6f6932b943243db327f19ea"
+    },
+    {
       "name": "Fox Business Network (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png",
       "category": "Business",
@@ -76457,6 +76583,20 @@
       "id": "3b9024eda56903e96ff7a116bbb9e56a"
     },
     {
+      "name": "Fox KPTV (1080p) [Geo-blocked]",
+      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Fox.us@KPTV",
+      "url": "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "90882b15edefc62d75eda702c9636e84"
+    },
+    {
       "name": "Fox KRIV (1080p)",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "category": "General",
@@ -76525,6 +76665,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "3faf68d517d32bfafa76a60586c85425"
+    },
+    {
+      "name": "Fox KTVU (1080p)",
+      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Fox.us@KTVU",
+      "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "a7ff05e287ad4a760d97d1635d0ecea2"
     },
     {
       "name": "Fox KVVU-TV (1080p) [Geo-blocked]",
@@ -76737,60 +76891,18 @@
       "id": "dd41701073bb94dbf77384d79da0ed23"
     },
     {
-      "name": "Fox Weather KTVU (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-      "category": "Weather",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "FoxWeather.us@KTVU",
-      "url": "https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "def8d675bdc015d4faefe1f91570e3a1"
-    },
-    {
-      "name": "Fox Weather WFLD (1080p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png",
-      "category": "Weather",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "FoxWeather.us@WFLD",
-      "url": "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "5135aeef7ce61485fe487dadb905958b"
-    },
-    {
-      "name": "Fox Weather WOFL (1080p)",
-      "logo": "https://i.imgur.com/9zu00TZ.png",
-      "category": "Weather",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "FoxWeather.us@WOFL",
-      "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "640de97cf4012ca3d7c549d4bd448f84"
-    },
-    {
-      "name": "Fox West (720p)",
+      "name": "Fox WFLD (1080p) [Geo-blocked]",
       "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
       "category": "General",
       "country": "Unknown",
       "country_name": "Unknown",
       "language": "Unknown",
       "nsfw": false,
-      "tvg_id": "Fox.us@West",
-      "url": "http://stream.cammonitorplus.net/1799/index.m3u8",
+      "tvg_id": "Fox.us@WFLD",
+      "url": "https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "805dba35f22bcc01bb7caebd6977ab9a"
+      "id": "25f090837193988e70804d0381e0bea0"
     },
     {
       "name": "Fox WFTX-TV (720p)",
@@ -76889,6 +77001,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "094590544595a2443ee3959b8445f374"
+    },
+    {
+      "name": "Fox WOFL (1080p)",
+      "logo": "https://imgx.fubo.tv/station_logos/fox_c.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Fox.us@WOFL",
+      "url": "https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "7adedf878a9d372159ac47eee136f334"
     },
     {
       "name": "Fox WTTG (1080p)",
@@ -77011,10 +77137,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "France24.fr@French",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+      "url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "ae9de234f7fd4db249fc48c90b92499d"
+      "id": "80387b78bf1f102221f84a7b76bc5f34"
     },
     {
       "name": "France 24 Arabic (1080p)",
@@ -77897,20 +78023,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "b73554d46e9944f2ac6ec073a5549008"
-    },
-    {
-      "name": "Fujairah TV (720p)",
-      "logo": "https://i.imgur.com/D2tOhbE.png",
-      "category": "Entertainment",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "FujairahTV.ae@SD",
-      "url": "https://live.kwikmotion.com/fujairahlive/fujairah.smil/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "f57a5e8668551dacc69723a3b1fcc45d"
     },
     {
       "name": "Fuji TV [Not 24/7]",
@@ -82267,6 +82379,20 @@
       "id": "d4a5c944722512fd2f22ad31f1c4169c"
     },
     {
+      "name": "HBO (United States) (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+      "category": "Movies;Series",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "HBO.us@East",
+      "url": "http://tvsen7.aynascope.net/hbo/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "cc83c6a5eab92773c229da48ab9f3ff8"
+    },
+    {
       "name": "HBO 2 (Czech Republic)",
       "logo": "https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226",
       "category": "Movies",
@@ -83065,20 +83191,6 @@
       "id": "8dfa6de72ad4e61a493534cc009ef5d9"
     },
     {
-      "name": "HGTV Asia (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
-      "category": "Lifestyle",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HGTVAsia.us@SD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=99",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "6a3aeb69e10b9f4c23a909c592804e32"
-    },
-    {
       "name": "HGTV Latin America (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png",
       "category": "Lifestyle",
@@ -83511,20 +83623,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "2486ede58c22617a7a3a858025fff907"
-    },
-    {
-      "name": "History Asia (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png",
-      "category": "Documentary",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HistoryAsia.us@SD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "7864e5348a49281c1ce4647747306dd7"
     },
     {
       "name": "History Hit (1080p)",
@@ -84263,10 +84361,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "HolyQuranRadio.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
+      "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "f228ff86ae130242a4baa88758e2ff2a"
+      "id": "54a22c9dcd1ccc54854cbca173dbffae"
     },
     {
       "name": "Holy Quran Radio Nablus (720p)",
@@ -85137,77 +85235,7 @@
       "id": "d9dd63dbfebbe05482a0fcbcef43bc6b"
     },
     {
-      "name": "HTV Sports (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/vi/3/3f/HTV_THETHAO_2014.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTVSports.vn@SD",
-      "url": "https://dethich.pw/htvthethao/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "a0c75b177f12adc14b306f5a567a345a"
-    },
-    {
-      "name": "HTV1 (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTV1.vn@SD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=190",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "979dd731ba1fbe359a2eaa680bb1ece8"
-    },
-    {
-      "name": "HTV2 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HTV2_-_Vie_Channel.png",
-      "category": "Entertainment;General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTV2.vn@HD",
-      "url": "https://dethich.pw/htv2/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "3a6b652ec6ca253329ce2ec3c56ede23"
-    },
-    {
-      "name": "HTV3 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/6/65/HTV3-2018.png",
-      "category": "Entertainment;General;Series",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTV3.vn@SD",
-      "url": "https://dethich.pw/htv3/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "c347df53c53e7ac227c77f888b97ac84"
-    },
-    {
-      "name": "HTV4 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/HTV4_logo.webp/960px-HTV4_logo.webp.png",
-      "category": "Education",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTV4.vn@HD",
-      "url": "https://dethich.pw/htv4/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "d652140f267a1457f9ead303b18395f7"
-    },
-    {
-      "name": "HTV7 (720p)",
+      "name": "HTV7 (1080p) [Geo-blocked]",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HTV7_logo.webp",
       "category": "General",
       "country": "Unknown",
@@ -85215,66 +85243,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "HTV7.vn@SD",
-      "url": "https://dethich.pw/htv7/index.m3u8",
+      "url": "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "60800be16b3ad1081261e99004347c1d"
-    },
-    {
-      "name": "HTV9 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HTV9_logo.webp",
-      "category": "General;News",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTV9.vn@SD",
-      "url": "https://dethich.pw/htv9/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "60a06695d0ae71c9bda307fb3fa1b9fa"
-    },
-    {
-      "name": "HTVC Family (720p)",
-      "logo": "https://i.ibb.co/BVQtkHgF/IMG-2899.png",
-      "category": "Family",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTVCFamily.vn@SD",
-      "url": "https://dethich.pw/htvcgiadinh/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "4ede9fd27f6657a58f9c43d20cc6397e"
-    },
-    {
-      "name": "HTVC Movies (720p)",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/HTVC%20Phim%20HD.png",
-      "category": "Movies;Series",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTVCMovies.vn@SD",
-      "url": "https://dethich.pw/htvcphim/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "c1a9c7427361cec139267d6c0a450a7d"
-    },
-    {
-      "name": "HTVC Women (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/vi/a/a9/HTVC_PHUNU.png",
-      "category": "Lifestyle",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "HTVCWomen.vn@SD",
-      "url": "https://dethich.pw/htvcphunu/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "3149455da97bc36c65cb9688c00910f1"
+      "id": "8b8130c7f6fada04a696249757cb5e7b"
     },
     {
       "name": "Huacho Peru TV",
@@ -93321,10 +93293,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "KIX.hk@SD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9901",
+      "url": "http://136.239.159.20:6610/001/2/ch00000090990000001263/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqszdaNqmegxz2VkIuTd%2B31ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001583&contentid=ch00000000000000001583&videoid=ch00000090990000001263&recommendtype=0&userid=1319115127597&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=D4NMMH3RZQXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "dcbcee309e0c7f307dec20dde51b2543"
+      "id": "851429b357d40f1cf73ae00d9a686e87"
     },
     {
       "name": "KK TV (1080p)",
@@ -93549,20 +93521,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "f3a326496c5e2cd8a3b399295449d21a"
-    },
-    {
-      "name": "KNXV-TV 61.1 (1080p)",
-      "logo": "https://i.imgur.com/43s7KXt.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KNXVTV611.us@HD",
-      "url": "https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "5db8da4b959d697834b0f8dfc11e4669"
     },
     {
       "name": "Kocaeli TV (1080p)",
@@ -94013,62 +93971,6 @@
       "id": "2164988c97c73ace2cd010ed0af8797c"
     },
     {
-      "name": "KSA Sports 1 (1080p)",
-      "logo": "https://i.imgur.com/ONKNOAp.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KSASports1.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "f99cd74972c8555b01dad3cdca3da1a9"
-    },
-    {
-      "name": "KSA Sports 2 (1080p)",
-      "logo": "https://i.imgur.com/v8ULLqg.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KSASports2.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "42feca94cb55bbfa91dad0e2dc26d559"
-    },
-    {
-      "name": "KSA Sports 3 (1080p)",
-      "logo": "https://i.imgur.com/BXfCvez.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KSASports3.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "3375c8e94c86f92dd7d75225c329f6b9"
-    },
-    {
-      "name": "KSA Sports 4 (1080p)",
-      "logo": "https://i.imgur.com/TNZEKP6.png",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KSASports4.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "6b4af37ef30f3d0974f31b75eecdd503"
-    },
-    {
       "name": "KSCE 38.1 (360p)",
       "logo": "https://i.imgur.com/FioxUa3.png",
       "category": "Religious",
@@ -94487,20 +94389,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "293fc64f1a67716b3a20d0fc32c59915"
-    },
-    {
-      "name": "Kurdistan TV (720p) [Not 24/7]",
-      "logo": "https://i.imgur.com/mjQptpc.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "KurdistanTV.iq@SD",
-      "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "e65d87eedbf7de9a9762d8dcc685c4ea"
     },
     {
       "name": "Kurdsat (1080p)",
@@ -101125,6 +101013,20 @@
       "id": "bbea3eff052616e2c91d2a0fc0557b8c"
     },
     {
+      "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Movies\",Cine+ Classic",
+      "logo": "https://i.imgur.com/y2zeLS3.jpeg",
+      "category": "Movies",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "CinePlusClassic.fr@SD",
+      "url": "http://99.27.51.147/CineClassic/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "0d0d0b7797e15086992081fe223b6f82"
+    },
+    {
       "name": "like Gecko) Chrome/149.0.0.0 Safari/537.3\" group-title=\"Movies\",cine.box",
       "logo": "",
       "category": "Movies",
@@ -103629,20 +103531,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "e706219baa1acfe764f92ad5914215a3"
-    },
-    {
-      "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\" group-title=\"General\",ABC (1080p)",
-      "logo": "https://i.imgur.com/pvXZ8DX.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "ABC.us@East",
-      "url": "https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "055e41076078ac411a1d76e0b33ab3bd"
     },
     {
       "name": "like Gecko) Chrome/81.0.4044.138 Safari/537.36\" group-title=\"Culture;Documentary\",HRT 3 (720p)",
@@ -107145,6 +107033,20 @@
       "id": "1ba1111601367ad861a4869a578c1453"
     },
     {
+      "name": "Mansudae Television [Not 24/7]",
+      "logo": "https://i.imgur.com/7xowUs2.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "MansudaeTelevision.kp@HD",
+      "url": "https://live.koryocdn.org/mansudae/89132171/video.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "6b3f1741a3fe2726027dd99d0c8b0778"
+    },
+    {
       "name": "Mantavya News (576p)",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png",
       "category": "News",
@@ -107409,6 +107311,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "928383dfcacef6fd09d7ef0588b95abf"
+    },
+    {
+      "name": "Marla Vision (576p)",
+      "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "MarlaVision.do@SD",
+      "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "e7d20d32a1c000f6ac07be570df8f574"
     },
     {
       "name": "Marosvasarhelyi Radio Romania (576p)",
@@ -111443,34 +111359,6 @@
       "id": "558f60d59c9be3610d3fb41e7c3eec1b"
     },
     {
-      "name": "MNT KCTV (1080p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "MNT.us@KCTV",
-      "url": "https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "e137b18e7d4aba6c5b51a59af564182f"
-    },
-    {
-      "name": "MNT KPTV (1080p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "MNT.us@KPTV",
-      "url": "https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "862a86de5fd87c36edc2871381a460d8"
-    },
-    {
       "name": "MNT WFLD (1080p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MyNetworkTV_2D_Logo.svg/960px-MyNetworkTV_2D_Logo.svg.png",
       "category": "General",
@@ -113137,20 +113025,6 @@
       "id": "13997af109da162d4477082e644198e5"
     },
     {
-      "name": "MTV (Japan)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png",
-      "category": "Entertainment",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "MTV.jp@SD",
-      "url": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "0cf334d9b2ab1ee7af39513d4683ad02"
-    },
-    {
       "name": "MTV (Taiwan)",
       "logo": "https://i.imgur.com/b9rvTjr.png",
       "category": "Entertainment",
@@ -114437,20 +114311,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "7581e06d018fc7f2ddce0dd874e2b015"
-    },
-    {
-      "name": "Music Box SD (720p)",
-      "logo": "https://i.ibb.co/cSHpm7qf/Music-Box.webp",
-      "category": "Music",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "MusicBox.vn@SD",
-      "url": "http://antm.dynu.net:14285/rtp/232.84.3.144:9588",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "b3e5e0c86f26cfced3365adcbc103fce"
     },
     {
       "name": "Music Box Sexy",
@@ -116217,20 +116077,6 @@
       "id": "bea115f1cdd0ce19ec4dee16e3958721"
     },
     {
-      "name": "NBC (1080p)",
-      "logo": "https://i.imgur.com/nxY84W5.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "NBC.us@East",
-      "url": "http://stream.cammonitorplus.net/1785/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "898d5156a6c6a3c3f57b4926409ee128"
-    },
-    {
       "name": "NBC 1 [Not 24/7]",
       "logo": "https://i.imgur.com/ykQerMH.png",
       "category": "General",
@@ -116243,6 +116089,34 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "0183788513197ad0fbe036240c1b4d88"
+    },
+    {
+      "name": "NBC 4 Los Angeles News (720p)",
+      "logo": "",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC4LosAngelesNews.us@HD",
+      "url": "https://jmp2.uk/plu-65790cda6e4f6a0008768764.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "97688f7155b0b22ce7bb0bbaab897b33"
+    },
+    {
+      "name": "NBC 5 Chicago News (1080p)",
+      "logo": "",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC5ChicagoNews.us@HD",
+      "url": "https://nbcu-nbcchicagonews-firetv.amagi.tv/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "dc3dab8637b7259110c4be8d17b5e991"
     },
     {
       "name": "NBC Comedy Vault (1080p)",
@@ -116271,6 +116145,34 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "2c06625a912a0df3b6fe6f7979fac866"
+    },
+    {
+      "name": "NBC KNBC",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC.us@KNBC",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/9ec16267-b02f-4553-8ced-eb5609a94412/4.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "92d342ab343f7bc88980fa934d67c767"
+    },
+    {
+      "name": "NBC KNSD",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC.us@KNSD",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/85a43b7d-9bec-4ab5-85a6-6d4a02b6c733/4.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "ed88d1923deef1da5edda5c27ecc0b08"
     },
     {
       "name": "NBC KNTV (1080p)",
@@ -116455,20 +116357,6 @@
       "id": "89eca421caf2407a95ef9055c4c1ed21"
     },
     {
-      "name": "NBC West (720p)",
-      "logo": "https://i.imgur.com/nxY84W5.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "NBC.us@West",
-      "url": "http://stream.cammonitorplus.net/1800/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "cb1488ab44179c0cf991ac6bf6b2b52a"
-    },
-    {
       "name": "NBC WGBA-TV (1080p)",
       "logo": "https://i.imgur.com/nxY84W5.png",
       "category": "General",
@@ -116567,6 +116455,20 @@
       "id": "7bdaa6ab387be972fce6254da510098a"
     },
     {
+      "name": "NBC WNBC",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC.us@WNBC",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/29b94913-6f38-4c8e-bc25-5dad02d3276f/4.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "8f138d9ce79c40ee9806f2860522592e"
+    },
+    {
       "name": "NBC WNYT (1080p)",
       "logo": "https://i.imgur.com/nxY84W5.png",
       "category": "General",
@@ -116663,6 +116565,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "263579076e93b926ae09aaa02022c004"
+    },
+    {
+      "name": "NBC WWBT (1080p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/nxY84W5.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NBC.us@WWBT",
+      "url": "https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "ac1db7848ea100bf187f59ef17d29394"
     },
     {
       "name": "NBN (480p)",
@@ -118737,6 +118653,20 @@
       "id": "0e026baa1385fbc599c1e34e37f9e1ca"
     },
     {
+      "name": "NHK BS (1080p)",
+      "logo": "https://i.imgur.com/t0uZcSR.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NHKBS.jp@SD",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001214/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BqvraU%2BA8%2FN%2B6NCam0oBPn1ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001445&contentid=ch00000000000000001445&videoid=ch00000090990000001214&recommendtype=0&userid=1516257620825&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=N8EJG3JY51DXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "f31376d6ffe4f134694f98562e31b7b9"
+    },
+    {
       "name": "NHK General TV JOJG-DTV (1080i)",
       "logo": "https://i.imgur.com/fAZ2BEZ.png",
       "category": "General",
@@ -118793,7 +118723,7 @@
       "id": "8adf4b4661c490efefd023b5def2cb3d"
     },
     {
-      "name": "NHK World-Japan HD (1080p)",
+      "name": "NHK World-Japan HD (720p)",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png",
       "category": "Culture;News",
       "country": "Unknown",
@@ -118801,10 +118731,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "NHKWorldJapan.jp@HD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=106",
+      "url": "http://170.83.16.50/NHK_WORLD/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "71c106f7277a7d33ec7d764f1f2050fc"
+      "id": "1ce2e7c4fc334ff5ef16834dfe4f503c"
     },
     {
       "name": "NHL AntenaPlay (576p) [Not 24/7]",
@@ -118891,6 +118821,20 @@
       "id": "2849d29497efbab326d8b8fe2f5c1541"
     },
     {
+      "name": "Nick Jr. (Bulgaria)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
+      "category": "Kids",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NickJr.bg@SD",
+      "url": "http://212.70.131.37:8000/play/a01t",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "fbbac2e8ea7b58d856165117cd926e5f"
+    },
+    {
       "name": "Nick Jr. (Croatia) (576p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",
       "category": "Kids",
@@ -118903,6 +118847,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "bd86144f3a13196fff70a4c74a0c43bd"
+    },
+    {
+      "name": "Nick Jr. (Israel)",
+      "logo": "https://i.imgur.com/KT4tdQs.png",
+      "category": "Kids",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "NickJr.il@SD",
+      "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/nick-jr-il/video.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "9a296d72d04ffae6e450c1785545a780"
     },
     {
       "name": "Nick Jr. (Italy) (720p)",
@@ -119143,18 +119101,18 @@
       "id": "10537c4c3a3441cb215b76bfb17dc5fb"
     },
     {
-      "name": "Nickelodeon (Netherlands) HD (1080i)",
+      "name": "Nickelodeon (Israel)",
       "logo": "https://i.imgur.com/E84jnP8.png",
       "category": "Kids",
       "country": "Unknown",
       "country_name": "Unknown",
       "language": "Unknown",
       "nsfw": false,
-      "tvg_id": "Nickelodeon.nl@HD",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071",
+      "tvg_id": "Nickelodeon.il@SD",
+      "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/yes-nickelodeon-il/video.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e115f5cdc05788f51adecdc0f6ae9abe"
+      "id": "2ba27ddc4ca610848c9a3c65dbb624d6"
     },
     {
       "name": "Nickelodeon (Romania) (576i)",
@@ -121493,20 +121451,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "555b0d740d54b8100b3a0a9f9217c3f0"
-    },
-    {
-      "name": "NTV (Ivory Coast) (1080p) [Not 24/7]",
-      "logo": "https://i.imgur.com/qqLXdHz.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "NTV.ci@SD",
-      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "4f311ca27b5984371995727df8951a21"
     },
     {
       "name": "NTV (Maldives)",
@@ -125583,6 +125527,20 @@
       "id": "95545ffe505ab1543aa104bb2ea380ed"
     },
     {
+      "name": "Paramount+ with Showtime (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png",
+      "category": "Movies;Series",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ParamountPluswithShowtime.us@East",
+      "url": "http://4.30.180.36:8420/showtime/index.m3u8?token=test",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "962867cc4eeca15de40c39fa57d79319"
+    },
+    {
       "name": "Paranormal State",
       "logo": "https://i.imgur.com/NmxhvAE.png",
       "category": "Entertainment",
@@ -126059,7 +126017,7 @@
       "id": "3ebea539f0302ddb1d9e0a07333bc45b"
     },
     {
-      "name": "PBO (1080p)",
+      "name": "PBO (Peru) (1080p)",
       "logo": "https://i.imgur.com/vBpxX4S.png",
       "category": "News",
       "country": "Unknown",
@@ -126070,7 +126028,21 @@
       "url": "http://190.93.224.42/PBO/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "33bf35d42f706c42b141116b30cd4567"
+      "id": "10513f51d23c0c358fd7200ccb35d37c"
+    },
+    {
+      "name": "PBO (Philippines) (576p)",
+      "logo": "https://i.imgur.com/HZURi7d.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "PBO.ph@SD",
+      "url": "http://136.239.173.10:6610/001/2/ch00000090990000001078/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq9SZLE5HgafIcQ2VcLQB9EytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001137&contentid=ch00000000000000001137&videoid=ch00000090990000001078&recommendtype=0&userid=1302493816250&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=52Y01DLD7HXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "dd9fe27b0e83578f6b12c3ce4d714907"
     },
     {
       "name": "PBR RidePass (720p)",
@@ -133171,20 +133143,6 @@
       "id": "ce6b91baa2956b30977d1947bc2ce322"
     },
     {
-      "name": "Polsat Games HD (1080p)",
-      "logo": "https://i.imgur.com/OSCrBvh.png",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "PolsatGames.pl@HD",
-      "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F426276697",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "ea2300b91bd4ff06f5b42cfa2d2b34d2"
-    },
-    {
       "name": "Polsat JimJam (576p)",
       "logo": "https://i.imgur.com/GjppUlg.png",
       "category": "Kids",
@@ -133899,7 +133857,7 @@
       "id": "d76dc7a88c1da86ee042e5289f15d78f"
     },
     {
-      "name": "Premier Sports (1080p) [Geo-blocked]",
+      "name": "Premier Sports (1080p)",
       "logo": "https://i.imgur.com/BURPHzI.png",
       "category": "Sports",
       "country": "Unknown",
@@ -133907,10 +133865,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "PremierSports.ph@SD",
-      "url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
+      "url": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "cc5cf62e9239958f5424e9177b1adede"
+      "id": "4bc419d36feedf3f72f1324e4deb54d1"
     },
     {
       "name": "Premier Sports 1 (1080p)",
@@ -135601,10 +135559,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "QatarTelevision.qa@SD",
-      "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
+      "url": "https://qatartv.akamaized.net/hls/live/20000609/qtv1/master.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "79a69fc3068b858db83278e362079632"
+      "id": "2ef93900ec56f937e850e8bdaaef6982"
     },
     {
       "name": "Qatar Television 2 (1080p)",
@@ -135699,10 +135657,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "QBC.qa@HD",
-      "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
+      "url": "https://live.kwikmotion.com/qbusinesslive/qbusiness.smil/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "b4731bddcaaa12c40628c61ec7d36efc"
+      "id": "d7157acf0b30fc84e28d86f75a661503"
     },
     {
       "name": "Qello Concerts by Stingray (1080p)",
@@ -140451,6 +140409,20 @@
       "id": "f3f6b8be6ac88774fee32e67bf3aaa04"
     },
     {
+      "name": "Red Social Codi TV (720p)",
+      "logo": "https://i.imgur.com/Yb4lhpG.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "RedSocialCodiTV.do@SD",
+      "url": "https://stream.procalive.com/red-social-codi/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "3d38dd0ee515b3353eb3967ccbd4da3d"
+    },
+    {
       "name": "Red TV Lebanon (1080p)",
       "logo": "https://i.imgur.com/bWwY885.png",
       "category": "News",
@@ -142353,20 +142325,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "5a9a9a431ead94c260e59648800af99d"
-    },
-    {
-      "name": "Roar WTVF (1080p)",
-      "logo": "https://iili.io/FxYNwOB.md.png",
-      "category": "Entertainment",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "Roar.us@WTVF",
-      "url": "https://amg01438-amg01438c25-vizio-us-10911.playouts.now.amagi.tv/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "ea084cca59adb06bb8a7c4762e849699"
     },
     {
       "name": "Robinson Ekspeditionen",
@@ -147473,10 +147431,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "SBC.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "f59af60a96b6cf284b3d8cc3eb52d195"
+      "id": "dea52d0aa4f282f2f0196c3fc66a05f0"
     },
     {
       "name": "SBC TV (720p) [Not 24/7]",
@@ -147911,6 +147869,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "b9a6b3182bb20bdb02dadfe37b4f6eaa"
+    },
+    {
+      "name": "Screambox TV (1080p)",
+      "logo": "https://i.imgur.com/MghRT59.png",
+      "category": "Entertainment",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ScreamboxTV.us@SD",
+      "url": "https://wurlcineverse.global.transmit.live/hls/678864b20b2848c81efe74be/v1/cinedigm_entertainment_corp_screamboxtv_1/vizio_us/latest/main/hls/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "aa7fa5f73c3f9cbe2fc31c84ba040d5a"
     },
     {
       "name": "ScreamIN (1080p)",
@@ -148765,6 +148737,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "64973d58fdb5d96704a52a7d5e41dfba"
+    },
+    {
+      "name": "Setanta Sports 1",
+      "logo": "https://i.imgur.com/8ANUZAu.png",
+      "category": "Sports",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "SetantaSports1.ru@SD",
+      "url": "http://45.195.139.56:8000/playlist.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "c341ccb6636993e962d153f7ad158c90"
     },
     {
       "name": "Setanta Sports 3 (1080p)",
@@ -149745,6 +149731,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "bb55a6c0885f758513178fb78c53a4f5"
+    },
+    {
+      "name": "Showtime Extreme (720p)",
+      "logo": "https://i.imgur.com/byJNJdm.png",
+      "category": "Movies",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "ShowtimeExtreme.us@East",
+      "url": "http://4.30.180.36:8420/showtimeextreme/index.m3u8?token=test",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "19c9c13c6c95e3cf7d75d3a9b64fa2bf"
     },
     {
       "name": "Showtime Family Zone (720p)",
@@ -157727,6 +157727,20 @@
       "id": "2e34d7093a8d5abbcdbc36f3bb27adf8"
     },
     {
+      "name": "Taiwan Plus TV (1080p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png",
+      "category": "Undefined",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TaiwanPlusTV.tw@SD",
+      "url": "https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "52cffbad146bed5beccd88df81318b70"
+    },
+    {
       "name": "Taiwan+",
       "logo": "https://i.imgur.com/SfcZyqm.png",
       "category": "News",
@@ -158971,6 +158985,20 @@
       "source": "Free-TV/playlist_zz_vod_it.m3u8",
       "status": "unknown",
       "id": "b15d84d602a6cbf73ce14fcbae042d4d"
+    },
+    {
+      "name": "TeenNick",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png",
+      "category": "Kids",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TeenNick.il@SD",
+      "url": "http://bethoven.af-stream.com:8080/s/jus4m2r6/teennick-il/video.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "4a143174f0fb8dc0e6f2fbdf4c713bb3"
     },
     {
       "name": "TEF Eivissa i Formentera",
@@ -162459,7 +162487,7 @@
       "id": "1bf58a6ba621e738a44d69f45c6fef5b"
     },
     {
-      "name": "Tezaur TV (576i)",
+      "name": "Tezaur TV (Moldova) (576i)",
       "logo": "https://i.imgur.com/eAagwLW.png",
       "category": "Music",
       "country": "Unknown",
@@ -162470,7 +162498,21 @@
       "url": "https://tezaurtv.md/stream/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "e05ca5b7e922542ca5006e5365604569"
+      "id": "4b288e7e7d8480bb1e9b49f462c23ec6"
+    },
+    {
+      "name": "Tezaur TV (Romania)",
+      "logo": "https://i.imgur.com/t5eDZxU.png",
+      "category": "Music",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TezaurTV.ro@SD",
+      "url": "http://91.235.165.117:8001/play/a091/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "189d867b29b6cb1146a772a715339778"
     },
     {
       "name": "TF1 (1080p)",
@@ -163073,20 +163115,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "17c184ed2e09edb3bfce5c788561d666"
-    },
-    {
-      "name": "The CW WWBT (1080p) [Geo-blocked]",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/The_CW_2024.svg/960px-The_CW_2024.svg.png",
-      "category": "General",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "TheCW.us@WWBT",
-      "url": "https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "d66ab18882f635df9efe37bc61eda905"
     },
     {
       "name": "The Daily Show",
@@ -164181,7 +164209,7 @@
       "id": "494b902160326e1cd770081e3c557add"
     },
     {
-      "name": "Thikrayat TV (1080p)",
+      "name": "Thikrayat TV (1080p) [Geo-blocked]",
       "logo": "https://i.imgur.com/AKa1X9d.png",
       "category": "Classic",
       "country": "Unknown",
@@ -164189,10 +164217,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "ThikrayatTV.sa@SD",
-      "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
+      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "341710ce438ad13a70729d376df5e815"
+      "id": "2fb7a1693c690ae1099efd82a077e1ae"
     },
     {
       "name": "This is Bulgaria HD (1080p)",
@@ -165187,6 +165215,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "c4b82189e66e5b0b7ae83d6897ad2aca"
+    },
+    {
+      "name": "TN (1080p)",
+      "logo": "https://i.imgur.com/vFwPhPS.png",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TN.ar@SD",
+      "url": "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "54ae92c934d2236def0145c2a3c63c44"
     },
     {
       "name": "TN8 (1080p)",
@@ -169177,6 +169219,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "fe23f5568c11253018ee848d0210bc0e"
+    },
+    {
+      "name": "TV Daja (1080p)",
+      "logo": "https://dajatv.com/wp-content/uploads/2021/09/logo_daja_2.png",
+      "category": "General",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "TVDaja.do@SD",
+      "url": "https://stream1.28tv.online/DajaTVCanal48/index.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "dc468ce707afc135d1351ad8de7f78d6"
     },
     {
       "name": "TV das Artes (360p)",
@@ -173323,7 +173379,7 @@
       "id": "e1d8b43bf92d422d79850f82f5a1f23e"
     },
     {
-      "name": "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
+      "name": "TVE Internacional Asia-Oceania (576p)",
       "logo": "https://i.ibb.co/RpKLCMvp/tve.png",
       "category": "General;Public",
       "country": "Unknown",
@@ -173331,10 +173387,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "TVEInternacionalAsiaOceania.es@SD",
-      "url": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8",
+      "url": "http://136.158.97.2:6610/001/2/ch00000090990000001112/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2Bq0ljLQuLaqTKdgvofK6hc4ytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001275&contentid=ch00000000000000001275&videoid=ch00000090990000001112&recommendtype=0&userid=1405270067404&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=O5OYCFP87ZQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "73126cde4de7ce66dc7f934433a63a7f"
+      "id": "646399eb784a6c13a5bdaed32c235fee"
     },
     {
       "name": "TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]",
@@ -173771,7 +173827,7 @@
       "id": "200f7cd8477ce3ca6358c8b8cd9a6e05"
     },
     {
-      "name": "TVM (Malta) (720p)",
+      "name": "TVM (Malta) (720p) [Geo-blocked]",
       "logo": "https://i.imgur.com/V0iMsED.png",
       "category": "General",
       "country": "Unknown",
@@ -173779,10 +173835,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "TVM.mt@SD",
-      "url": "https://dist11.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/2/0/index.m3u8",
+      "url": "http://stream.smashmalta.com:25461/smash/public/19",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "4ad3be872887ca1261dc631328acdea7"
+      "id": "64f5e74b0c56f84f3e54fff1bfb26d25"
     },
     {
       "name": "TVM (Mozambique) (480p)",
@@ -173981,7 +174037,7 @@
       "id": "11739d787a91d777a214b796788d117c"
     },
     {
-      "name": "TVMnews+ (720p)",
+      "name": "TVMnews+ (720p) [Geo-blocked]",
       "logo": "https://i.imgur.com/CFcst4g.png",
       "category": "News",
       "country": "Unknown",
@@ -173989,10 +174045,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "TVMnewsPlus.mt@SD",
-      "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/3/0/index.m3u8",
+      "url": "http://stream.smashmalta.com:25461/smash/public/20",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "30223238496e33e99753e58cf649b120"
+      "id": "df34ac20a86daae084cf45bb8dfd40e0"
     },
     {
       "name": "TVModum (720p)",
@@ -174009,7 +174065,7 @@
       "id": "9fa4f04eb9f5009167182470d6082bbe"
     },
     {
-      "name": "TVMsport+ (720p)",
+      "name": "TVMsport+ (720p) [Geo-blocked]",
       "logo": "https://i.imgur.com/YIreFti.png",
       "category": "Sports",
       "country": "Unknown",
@@ -174017,10 +174073,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "TVMsportPlus.mt@SD",
-      "url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
+      "url": "http://stream.smashmalta.com:25461/smash/public/29",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "fb3122a14ddf58d62d045e9730227604"
+      "id": "a3ece98068a5d604a2f8567c0d3e1fec"
     },
     {
       "name": "TVN (Chile) (1080p)",
@@ -180239,7 +180295,7 @@
       "id": "c48729a606522d58d0ac12a69ef03de5"
     },
     {
-      "name": "Vinh Long TV 1 (720p)",
+      "name": "Vinh Long TV 1 (576p) [Not 24/7]",
       "logo": "https://i.imgur.com/5YFsqPx.png",
       "category": "General;News",
       "country": "Unknown",
@@ -180247,10 +180303,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VinhLongTV1.vn@SD",
-      "url": "https://dethich.pw/thvl1/index.m3u8",
+      "url": "http://125hvt.ddns.net:21585/thvl1/playlist.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "42fda5db258a4b72abdd156cfb780c67"
+      "id": "abc806b12c68fc10944044e0c477673b"
     },
     {
       "name": "Vinh Long TV 2 (1080p)",
@@ -180265,48 +180321,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "41162432ca392ce82cefc984d97b41ff"
-    },
-    {
-      "name": "Vinh Long TV 3 (720p)",
-      "logo": "https://i.imgur.com/OQXEhqu.png",
-      "category": "Entertainment;Movies",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VinhLongTV3.vn@SD",
-      "url": "https://dethich.pw/thvl3/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "b2d27b014a6406cb3af5d9f13d42a5bf"
-    },
-    {
-      "name": "Vinh Long TV 4 (720p)",
-      "logo": "https://i.imgur.com/ARhIkvR.png",
-      "category": "Culture;Entertainment;Sports;Travel",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VinhLongTV4.vn@SD",
-      "url": "https://dethich.pw/thvl4/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "68577f1247fe46ab064f4eccca8115b5"
-    },
-    {
-      "name": "Vinh Long TV 5 (720p)",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png",
-      "category": "Culture;Entertainment;Music;News",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VinhLongTV5.vn@SD",
-      "url": "https://dethich.pw/thvl5/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "840c3fe11ad7152be44cccf46d09cfb8"
     },
     {
       "name": "Vintage Music (720p)",
@@ -181409,24 +181423,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VTV1.vn@HD",
-      "url": "https://dethich.pw/vtv1/index.m3u8",
+      "url": "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "fdb77025be9f5a6f51e2ebf43937369b"
-    },
-    {
-      "name": "VTV10 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/VTV10_logo_2026.png/960px-VTV10_logo_2026.png",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV10.vn@HD",
-      "url": "https://dethich.pw/vtv10/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "1372b4b4575e1f8932993e3027aaf338"
+      "id": "f94412256cc2cb20dcf7d2b4947cfed7"
     },
     {
       "name": "VTV2 HD (1080p)",
@@ -181457,20 +181457,6 @@
       "id": "663d1165352c584d34d93ec2e3f1984c"
     },
     {
-      "name": "VTV3 HD (720p)",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/VTV3_logo_07-09-2026.png/960px-VTV3_logo_07-09-2026.png",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV3.vn@HD",
-      "url": "https://dethich.pw/vtv3/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "1247f4e173a22055ec3c0020c08ade80"
-    },
-    {
       "name": "VTV4 HD (720p)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/c/cd/VTV4_logo_2026.png",
       "category": "Undefined",
@@ -181479,66 +181465,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VTV4.vn@HD",
-      "url": "https://dethich.pw/vtv4/index.m3u8",
+      "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "55a9d85f4fea1b701966f7f6732ca1a5"
-    },
-    {
-      "name": "VTV5 HD (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4c/VTV5_logo_2025.png",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV5.vn@HD",
-      "url": "https://dethich.pw/vtv5/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "ccafdbdceeef7be08a7c1d543fdc7d79"
-    },
-    {
-      "name": "VTV5 Tay Nam Bo HD (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/d/dd/VTV5_T%C3%A2y_Nam_B%E1%BB%99.webp",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV5TayNamBo.vn@HD",
-      "url": "https://dethich.pw/vtv5tnb/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "2562089cc5a01de940ed097cd4772769"
-    },
-    {
-      "name": "VTV5 Tay Nguyen HD (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Logo_m%E1%BB%9Bi_2026.webp",
-      "category": "Undefined",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV5TayNguyen.vn@HD",
-      "url": "http://dethich.pw/vtv5tn/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "3e0a561dc5ab0a4a5d2396c05eb3d8d7"
-    },
-    {
-      "name": "VTV6 (720p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/VTV6_new_logo_2026.webp",
-      "category": "Sports",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "VTV6.vn@HD",
-      "url": "https://dethich.pw/vtv6/index.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "bdae62ea68fe8fbba3161daf30e757b0"
+      "id": "b9cf48c345868685b2331b8afa15a93d"
     },
     {
       "name": "VTV7 HD (720p)",
@@ -181549,10 +181479,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VTV7.vn@HD",
-      "url": "https://dethich.pw/vtv7/index.m3u8",
+      "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "925780683cb921cc644c9322e5eb885e"
+      "id": "aff157cd1f8127501a8ae36f00d7af1e"
     },
     {
       "name": "VTV8 HD (720p)",
@@ -181563,10 +181493,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VTV8.vn@HD",
-      "url": "https://dethich.pw/vtv8/index.m3u8",
+      "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "0a31bb26dd259ace3663fddbfbcfbcaf"
+      "id": "5eb21db652a517a021cfd8a80b0055af"
     },
     {
       "name": "VTV9 HD (720p)",
@@ -181577,10 +181507,10 @@
       "language": "Unknown",
       "nsfw": false,
       "tvg_id": "VTV9.vn@HD",
-      "url": "https://dethich.pw/vtv9/index.m3u8",
+      "url": "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
       "source": "iptv-org/index",
       "status": "unknown",
-      "id": "043d93046bd7c8bbaba3994fa45732a7"
+      "id": "17252b79bca38c7ef101adb51ded27c5"
     },
     {
       "name": "Vyas Channel (576p)",
@@ -182813,20 +182743,6 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "7947a68c8657722af04d95429b843b53"
-    },
-    {
-      "name": "WFTS-TV 32.1 (1080p)",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/2/27/WWAY_logo.png",
-      "category": "News",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "WFTSTV321.us@HD",
-      "url": "https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "020014f02606f8a67efc31af45cd377f"
     },
     {
       "name": "WGGS-TV 16.1",
@@ -184817,20 +184733,6 @@
       "id": "20387a47efa6248c73294c47611afa05"
     },
     {
-      "name": "YouTV",
-      "logo": "https://i.imgur.com/H8is0Qt.png",
-      "category": "Entertainment;Family",
-      "country": "Unknown",
-      "country_name": "Unknown",
-      "language": "Unknown",
-      "nsfw": false,
-      "tvg_id": "YouTV.vn@SD",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=31",
-      "source": "iptv-org/index",
-      "status": "unknown",
-      "id": "cafd45396003d9cc95c8fd1b6d60dc5b"
-    },
-    {
       "name": "YOY International (576p)",
       "logo": "https://hosting.renderforestsites.com/35126779/1657983/media/3ed50b4273b16759c16450206bec0196.png",
       "category": "General",
@@ -185151,6 +185053,20 @@
       "source": "iptv-org/index",
       "status": "unknown",
       "id": "fcc5cb9735c9e50d2fda0afa5602a854"
+    },
+    {
+      "name": "Zagros 24 (1080p)",
+      "logo": "https://zagros24.net/wp-content/uploads/2026/04/ZAGROS24-Pos-scaled.png",
+      "category": "News",
+      "country": "Unknown",
+      "country_name": "Unknown",
+      "language": "Unknown",
+      "nsfw": false,
+      "tvg_id": "Zagros24.iq@SD",
+      "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8",
+      "source": "iptv-org/index",
+      "status": "unknown",
+      "id": "8606144b255b32b16da52a64c030428b"
     },
     {
       "name": "Zagros TV (Iran) (576p)",
